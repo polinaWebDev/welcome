@@ -1,0 +1,11 @@
+Полина Александровна
+ИТ11.24.1ВФ
+ZaytsevaPA23@spb.ithub.ru
+
+1. Создать проект
+2. Создать welcome.txt файл
+3. Инициализировать git
+4. git remote add origin https://github.com/polinaWebDev/welcome.git
+5. git add .
+6. git commit -m "init"
+7. git push -u origin main
