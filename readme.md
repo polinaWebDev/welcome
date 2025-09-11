@@ -11,4 +11,5 @@ ZaytsevaPA23@spb.ithub.ru
 4. git commit -m "add readme"
 5. git push -u origin main
 
-![Screenshot20250911at170226.png](assets/Screenshot 2025-09-11 at 17.02.26.png)
+<img width="473" height="339" alt="Screenshot 2025-09-11 at 17 09 42" src="https://github.com/user-attachments/assets/8c9d1a2c-c98f-423a-8efa-171cb954be76" />
+
